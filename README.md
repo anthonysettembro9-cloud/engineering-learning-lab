@@ -16,6 +16,9 @@ Projects range from small Python programs to future work involving electronics, 
 
 | 002 | [Card Deck Simulator](002-card-deck-simulator/) | Random card selection, lists, functions, and variable scope | Complete |
 
+| 003 | [Poker Hand Evaluator](003-poker-hand-evaluator/) | Dictionaries, sets, classification algorithms, modular design, and automated testing | Complete |
+
+| 004 | [Seven-Card Poker Evaluator](004-seven-card-evaluator/) | Seven-card evaluation, tie-breaking, and two-player showdown simulation | Completed |
 *More projects will be added as I continue learning.*
 
 ## Learning Goals
