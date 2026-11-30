@@ -19,6 +19,8 @@ Projects range from small Python programs to future work involving electronics, 
 | 003 | [Poker Hand Evaluator](003-poker-hand-evaluator/) | Dictionaries, sets, classification algorithms, modular design, and automated testing | Complete |
 
 | 004 | [Seven-Card Poker Evaluator](004-seven-card-evaluator/) | Seven-card evaluation, tie-breaking, and two-player showdown simulation | Completed |
+
+| 005 | [Monte Carlo Simulator](005-monte-carlo-simulator/) | Python, Matplotlib | Monte Carlo sampling, exact enumeration, statistical analysis, and algorithm optimization. |
 *More projects will be added as I continue learning.*
 
 ## Learning Goals
