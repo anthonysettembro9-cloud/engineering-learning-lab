@@ -1,4 +1,5 @@
 # Poker Analysis Engine
+[![Python Tests](https://github.com/anthonysettembro9-cloud/poker-analysis-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/anthonysettembro9-cloud/poker-analysis-engine/actions/workflows/tests.yml)
 
 A Python-based computational probability engine for Texas Hold'em, featuring Monte Carlo simulation, exact combinatorial enumeration, hand evaluation, and guaranteed-outcome optimization.
 
