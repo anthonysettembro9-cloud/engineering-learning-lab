@@ -1,51 +1,135 @@
-# Engineering Learning Lab
+# Poker Analysis Engine
 
-## About This Repository
+A Python-based computational probability engine for Texas Hold'em, featuring Monte Carlo simulation, exact combinatorial enumeration, hand evaluation, and guaranteed-outcome optimization.
 
-This repository documents my journey learning programming, computer science, electronics, and engineering through hands-on projects.
+## Features
 
-Rather than focusing entirely on tutorials, my goal is to build projects independently, develop problem-solving skills, and gradually take on more complex technical challenges.
+- Five-card and seven-card hand evaluation
+- Complete hand ranking and tie-breaking
+- Monte Carlo probability estimation
+- Exact combinatorial enumeration
+- Known and unknown opponent simulation
+- Preflop, flop, turn, and river support
+- Guaranteed-outcome detection
+- Performance benchmarking
+- Statistical accuracy analysis
+- Automated regression tests
+- Matplotlib data visualization
 
-Projects range from small Python programs to future work involving electronics, microcontrollers, CAD, mechanical design, and hardware.
+## Performance
 
-## Projects
+Baseline Monte Carlo benchmarks on an Apple M3:
 
-| # | Project | Technologies | Description |
-|---|---|---|---|
-| 001 | [Number Guessing Game](001-number-guessing-game/) | Python | A terminal-based guessing game featuring random number generation, input validation, error handling, and guess tracking. |
-| 002 | [Card Deck Simulator](002-card-deck-simulator/) | Random card selection, lists, functions, and variable scope | Complete |
-| 003 | [Poker Hand Evaluator](003-poker-hand-evaluator/) | Dictionaries, sets, classification algorithms, modular design, and automated testing | Complete |
-| 004 | [Seven-Card Poker Evaluator](004-seven-card-evaluator/) | Seven-card evaluation, tie-breaking, and two-player showdown simulation | Completed |
-| 005 | [Monte Carlo Simulator](005-monte-carlo-simulator/) | Python, Matplotlib | Monte Carlo sampling, exact enumeration, statistical analysis, and algorithm optimization. |
-*More projects will be added as I continue learning.*
+| Simulations | Execution Time |
+|---:|---:|
+| 100 | 0.0328s |
+| 1,000 | 0.3504s |
+| 10,000 | 3.4260s |
 
-## Learning Goals
+Baseline throughput: approximately 2,900 simulations per second.
 
-- Strengthen my programming skills in Python, Java, and other languages.
-- Learn to design, build, test, and debug software independently.
-- Explore electronics, circuits, microcontrollers, and mechanical systems.
-- Develop CAD and hardware prototyping skills.
-- Apply mathematics, probability, and statistics to real-world projects.
-- Learn proper documentation, testing, and version control.
+### Algorithm Optimization
 
-## Long-Term Projects
+Guaranteed-outcome detection eliminates redundant computation by identifying mathematically certain results.
 
-One of my primary goals is to develop a poker statistics and opponent analysis system that uses historical game data to identify patterns in player behavior.
+In a guaranteed-outcome scenario with four known community cards:
 
-I am also interested in creating projects that combine software with physical hardware, such as sensor-based devices, servo-controlled mechanisms, and custom-designed components.
+- Requested simulations: 1,000,000
+- Required board evaluations: 44
+- Execution time: 0.0182 seconds
+- Reduction in evaluations: 99.9956%
 
-These larger projects will be developed as I build the necessary skills through smaller experiments.
+These improvements apply specifically to guaranteed-outcome scenarios.
 
-## Development Process
+## Statistical Accuracy
 
-For each project, I aim to:
+Monte Carlo estimates are validated against exact combinatorial enumeration.
 
-1. Define the objective and technical requirements.
-2. Design and implement a solution.
-3. Test the project against expected behaviors.
-4. Debug and improve the implementation.
-5. Document what I built and learned.
+In one experiment using 100,000 simulations:
 
-## Repository Purpose
+- Exact probability: 19.3939%
+- Estimated probability: 19.5040%
+- Absolute error: 0.1101 percentage points
 
-This repository is primarily a record of my technical development. Early projects are intentionally simple, with the goal of progressing toward more challenging and original engineering work over time.
+### Probability Convergence
+
+![Monte Carlo Convergence](visualizations/monte_carlo_convergence.png)
+
+### Absolute Error
+
+![Monte Carlo Error](visualizations/monte_carlo_error.png)
+
+## Architecture
+
+| Component | Responsibility |
+|---|---|
+| deck.py | Card generation and sampling |
+| evaluator.py | Five-card hand classification |
+| seven_card_evaluator.py | Seven-card evaluation and tie-breaking |
+| simulator.py | Monte Carlo probability engine |
+| exact_simulator.py | Exact enumeration and guaranteed-outcome detection |
+
+## Repository Structure
+
+```text
+poker-analysis-engine/
+├── src/
+├── tests/
+├── benchmarks/
+├── experiments/
+├── visualizations/
+├── main.py
+├── requirements.txt
+└── README.md
+```
+
+## Installation
+
+```bash
+git clone https://github.com/anthonysettembro9-cloud/poker-analysis-engine.git
+cd poker-analysis-engine
+python3 -m pip install -r requirements.txt
+```
+
+## Usage
+
+Run the interactive simulator:
+
+```bash
+python3 main.py
+```
+
+Run the automated tests:
+
+```bash
+python3 -m tests.test_simulator
+```
+
+Run the guaranteed-outcome benchmark:
+
+```bash
+python3 -m benchmarks.benchmark
+```
+
+Generate statistical accuracy graphs:
+
+```bash
+python3 -m experiments.accuracy_test
+```
+
+## Technologies
+
+- Python
+- Matplotlib
+- Monte Carlo Methods
+- Combinatorics
+- Computational Statistics
+- Algorithm Design
+- Automated Testing
+- Git and GitHub
+
+## Development
+
+Independently designed, implemented, tested, and optimized.
+
+The original development stages are preserved in the repository's Git history and the archive/learning-lab branch.

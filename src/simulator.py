@@ -1,5 +1,5 @@
-from deck import create_deck, draw_cards
-from seven_card_evaluator import compare_hand
+from src.deck import create_deck, draw_cards
+from src.seven_card_evaluator import compare_hand
 
 def create_remaining_deck(player1, player2, community_cards):
     deck = create_deck()
@@ -17,7 +17,7 @@ def simulate_once(player1, player2, community_cards):
     return winner
 
 def run_simulation(player1, player2, community_cards, simulations):
-    from exact_simulator import detect_guaranteed_outcome
+    from src.exact_simulator import detect_guaranteed_outcome
     results = {
         "Player 1 Wins" : 0,
         "Player 2 Wins" : 0,

@@ -1,6 +1,6 @@
 from itertools import combinations
-from simulator import create_remaining_deck
-from seven_card_evaluator import compare_hand
+from src.simulator import create_remaining_deck
+from src.seven_card_evaluator import compare_hand
 
 def run_exact_simulation(player1, player2, community_cards):
     remaining_deck = create_remaining_deck(player1, player2, community_cards)

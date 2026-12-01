@@ -1,5 +1,5 @@
-from simulator import run_simulation, calculate_probabilities
-from deck import draw_cards, create_deck
+from src.simulator import run_simulation, calculate_probabilities
+from src.deck import draw_cards, create_deck
 deck = create_deck()
 player1_cards = draw_cards(deck, 2)
 while True:

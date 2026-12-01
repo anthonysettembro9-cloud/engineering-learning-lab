@@ -1,5 +1,5 @@
 import time
-from simulator import run_simulation
+from src.simulator import run_simulation
 
 player1_cards = ["Ace of Hearts", "King of Hearts"]
 player2_cards = ["2 of Clubs", "3 of Clubs"]

@@ -1,5 +1,5 @@
-from simulator import create_remaining_deck, simulate_once, simulate_unknown_opponent
-from exact_simulator import run_exact_simulation, detect_guaranteed_outcome
+from src.simulator import create_remaining_deck, simulate_once, simulate_unknown_opponent
+from src.exact_simulator import run_exact_simulation, detect_guaranteed_outcome
 
 player1 = ["Ace of Hearts", "King of Hearts"]
 player2 = ["Queen of Clubs", "Queen of Spades"]
@@ -30,7 +30,7 @@ assert len(remaining_deck) == len(set(remaining_deck))
 
 print("All remaining deck tests passed!")
 
-from simulator import simulate_once
+from src.simulator import simulate_once
 
 player1 = ["Ace of Hearts", "Ace of Clubs"]
 player2 = ["King of Hearts", "King of Clubs"]
@@ -68,7 +68,7 @@ assert simulate_once(player1, player2, community) in valid_results
 
 print("All 6 single simulation tests passed!")
 
-from simulator import run_simulation
+from src.simulator import run_simulation
 
 player1 = ["Ace of Hearts", "Ace of Clubs"]
 player2 = ["King of Hearts", "King of Clubs"]
@@ -97,7 +97,7 @@ assert results["Tie"] == 100
 
 print("All 4 Monte Carlo simulation tests passed!")
 
-from simulator import calculate_probabilities
+from src.simulator import calculate_probabilities
 
 assert calculate_probabilities({
     "Player 1 Wins": 8200,
@@ -125,7 +125,7 @@ assert calculate_probabilities({
 
 print("All 4 probability calculation tests passed!")
 
-from simulator import simulate_unknown_opponent
+from src.simulator import simulate_unknown_opponent
 
 player1 = ["Ace of Hearts", "Ace of Clubs"]
 valid_results = ["Player 1 Wins", "Player 2 Wins", "Tie"]
@@ -187,7 +187,7 @@ assert results["Player 1 Wins"] == 100
 
 print("All 4 unknown opponent integration tests passed!")
 
-from exact_simulator import run_exact_simulation
+from src.exact_simulator import run_exact_simulation
 
 player1 = ["Ace of Hearts", "Ace of Clubs"]
 player2 = ["King of Hearts", "King of Clubs"]
@@ -229,7 +229,7 @@ assert community == original
 
 print("All 6 exact enumeration tests passed!")
 
-from exact_simulator import detect_guaranteed_outcome
+from src.exact_simulator import detect_guaranteed_outcome
 
 # Test 1: Guaranteed Player 1 victory
 player1 = ["Ace of Hearts", "King of Hearts"]

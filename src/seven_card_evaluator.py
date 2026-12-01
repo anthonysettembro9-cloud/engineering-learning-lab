@@ -1,5 +1,5 @@
 from itertools import combinations
-from evaluator import evaluate_hand, extract_ranks, convert_ranks, count_ranks
+from src.evaluator import evaluate_hand, extract_ranks, convert_ranks, count_ranks
 
 def generate_combinations(combined_hands):
     combintations_cards = list(combinations(combined_hands, 5))

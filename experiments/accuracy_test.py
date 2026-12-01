@@ -1,5 +1,5 @@
-from simulator import run_simulation, calculate_probabilities
-from exact_simulator import run_exact_simulation
+from src.simulator import run_simulation, calculate_probabilities
+from src.exact_simulator import run_exact_simulation
 import matplotlib.pyplot as plt
 
 
@@ -39,7 +39,7 @@ plt.axhline(y=player1_exact, linestyle="--", label="Exact Probability")
 plt.legend()
 plt.grid(True)
 plt.tight_layout()
-plt.savefig("monte_carlo_convergence.png", dpi=300)
+plt.savefig("visualizations/monte_carlo_convergence.png", dpi=300)
 plt.figure()
 
 plt.plot(simulation_counts, player1_errors, marker="o", label="Absolute Error")
@@ -50,6 +50,6 @@ plt.xscale("log")
 plt.legend()
 plt.grid(True)
 plt.tight_layout()
-plt.savefig("monte_carlo_error.png", dpi=300)
+plt.savefig("visualizations/monte_carlo_error.png", dpi=300)
 
 plt.show()
